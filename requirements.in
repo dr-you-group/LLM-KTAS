@@ -1,0 +1,14 @@
+charset-normalizer==3.4.2
+dotenv==0.9.9
+fastapi-cli==0.0.12
+ipython_pygments_lexers==1.1.1
+jupyter_core==5.8.1
+lifelines==0.30.3
+mdurl==0.1.2
+mistral_common==1.8.5
+mypy_extensions==1.1.0
+ollama-gui==1.2.1
+pip-chill==1.0.5
+pydantic_core==2.33.2
+ray==2.49.1
+stack-data==0.6.3
